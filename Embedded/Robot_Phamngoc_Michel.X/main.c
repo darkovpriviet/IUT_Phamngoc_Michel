@@ -59,7 +59,7 @@ int main(void) {
     //SetupPidAsservissement(&robotState.PidTheta,7,140,0,10,200,0);
     
     SetupPidAsservissement(&robotState.PDAng,50,0,5,60,0,10);
-    SetupPidAsservissement(&robotState.PDLin,35,0,2,600,,10);
+    SetupPidAsservissement(&robotState.PDLin,35,0,2,60,0,10);
     
    
 

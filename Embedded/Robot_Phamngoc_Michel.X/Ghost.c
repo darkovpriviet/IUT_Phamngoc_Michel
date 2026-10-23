@@ -237,35 +237,41 @@ void carre(){
              
         case  DROIT:
              
-            Consigne(1.155,0,0);
+            Consigne(0.75,0,0);
             compteur_etape++;
             etapecarre=ATTENTE2;
            
             break; 
         
         case  POINTA:
-           Consigne(1.155,0.489,0);
+           Consigne(0.75,1.25,0);
             compteur_etape++;
             etapecarre=ATTENTE2;
             break; 
         case POINTB:
-            Consigne(1.644,0.489,0);
+            Consigne(0.75,1.75,0);
              compteur_etape++;
             etapecarre=ATTENTE2;
             break;
         case POINTC:
-            Consigne(1.644,0,0);
+            Consigne(1.25,1.75,0);
              compteur_etape++;
             etapecarre=ATTENTE2;
             break;
         case POINTD:
-            Consigne(1.155,0,0);
+            Consigne(1.25,1.25,0);
+             compteur_etape++;
+            etapecarre=ATTENTE2;
+            break;
+        case POINTR:
+            Consigne(0.75,1.25,0);
              compteur_etape++;
             etapecarre=ATTENTE2;
             break;
         case POINTE:
              //Consigne(0,0,0);
-            Consigne(1.155 + 0.489/2, 0.489/2,0);
+            
+            Consigne(1,1.5,0);
             compteur_etape=0;
             etapecarre=75;
      
