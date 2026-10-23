@@ -22,6 +22,7 @@
 #define POINTD 6
 #define POINTR 7
 #define POINTE 8 
+#define rayonL 11.5
 
 
 

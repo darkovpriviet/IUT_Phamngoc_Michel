@@ -207,7 +207,7 @@ void UartProcessDecodedMessage(int function,
   break;
   
         case COMMAND_PD_ANG:
-              //SetupPidAsservissement(&robotState.PDLin,getFloatFromBytes(payload,0),0,getFloatFromBytes(payload,4),100,400,200);
+           SetupPidAsservissement(&robotState.PDLin,getFloatFromBytes(payload,0),0,getFloatFromBytes(payload,4),100,400,200);
             break;
         default:
             break;

@@ -30,7 +30,7 @@ Command:
   build/default/production/Ghost.o \
   --local-stack \
   --defsym=__MPLAB_BUILD=1 \
-  -Tp33EP512MU814.00003d30.00 \
+  -Tp33EP512MU814.00010020.00 \
   --stack=16 \
   --check-sections \
   --data-init \
@@ -159,11 +159,11 @@ Default Scalar Model: Small
 section                    address   length (PC units)   length (bytes) (dec)
 -------                    -------   -----------------   --------------------
 .text                        0x200              0x127e          0x1bbd  (7101)
-.text                       0x147e              0x2322          0x34b3  (13491)
-.dinit                      0x37a0                0xca           0x12f  (303)
-.text                       0x386a               0x366           0x519  (1305)
+.text                       0x147e              0x234c          0x34f2  (13554)
+.dinit                      0x37ca                0xca           0x12f  (303)
+.text                       0x3894               0x366           0x519  (1305)
 
-                   Total "program" memory used (bytes):         0x56b8  (22200) 4%
+                   Total "program" memory used (bytes):         0x56f7  (22263) 4%
 
 
 Auxflash Memory  [Origin = 0x7fc000, Length = 0x3ffa]
@@ -415,135 +415,135 @@ External Symbols in Program Memory (by address):
                   0x001d8a                  _UartEncodeAndSendMessage
                   0x001e2c                  _UartDecodeMessage
                   0x001ee2                  _UartProcessDecodedMessage
-                  0x0020b0                  _Consigne
-                  0x00232c                  _SetRobotState
-                  0x002394                  _SetRobotAutoControlState
-                  0x0023ae                  _SetupPidAsservissement
-                  0x0023fe                  _PWMSetSpeedConsignePolaire
-                  0x00241c                  _PWMSetSpeedCommandPolaire
-                  0x0024ce                  _Correcteur
-                  0x0026c0                  _UpdateAsservissement
-                  0x00272c                  _UpdateAsservissementGhost
-                  0x002816                  _UpdateAngleUnwrap
-                  0x002882                  _TransmitAsserv
-                  0x00299a                  _InitQEI1
-                  0x0029ae                  _InitQEI2
-                  0x0029be                  _QEIUpdateData
-                  0x002c7a                  _SendPositionData
-                  0x002cd4                  _InitTimer1
-                  0x002cec                  _InitTimer4
-                  0x002d04                  _InitTimer23
-                  0x002d38                  _SetFreqTimer1
-                  0x002ea2                  _SetFreqTimer4
-                  0x00300c                  _ModuloByAngle
-                  0x00306a                  _Modulo2PIAngleRadian
-                  0x0030ce                  _getFloat
-                  0x0030f6                  _getDouble
-                  0x003116                  _getBytesFromFloat
-                  0x003150                  _getBytesFromInt32
-                  0x00318c                  _getBytesFromDouble
-                  0x0031c6                  _distancePointDroite
-                  0x0032da                  _InitPWM
-                  0x003312                  _PWMSetSpeedConsigne
-                  0x003358                  _PWMUpdateSpeed
-                  0x003554                  _Abs
-                  0x00357e                  _Max
-                  0x0035ac                  _Min
-                  0x0035da                  _LimitToInterval
-                  0x003622                  _RadianToDegree
-                  0x003658                  _DegreeToRadian
-                  0x00368e                  _getFloatFromBytes
-                  0x0036d0                  _SendMessage
-                  0x00370e                  _CB_TX1_Add
-                  0x003730                  _CB_TX1_Get
-                  0x003750                  _SendOne
-                  0x003764                  _CB_TX1_IsTranmitting
-                  0x00376c                  _CB_TX1_GetDataSize
-                  0x003792                  _CB_TX1_GetRemainingSize
-                  0x00386a                  _InitIO
-                  0x0038e4                  _LockIO
-                  0x0038f8                  _UnlockIO
-                  0x00390c                  _InitADC1
-                  0x003986                  _ADC1StartConversionSequence
-                  0x003990                  _ADCGetResult
-                  0x003998                  _ADCIsConversionFinished
-                  0x0039a0                  _ADCClearConversionFinishedFlag
-                  0x0039aa                  _InitOscillator
-                  0x003a46                  _CB_RX1_Add
-                  0x003a6e                  _CB_RX1_Get
-                  0x003a8e                  _CB_RX1_IsDataAvailable
-                  0x003aa2                  _CB_RX1_GetDataSize
-                  0x003ac8                  _CB_RX1_GetRemainingSize
-                  0x003ada                  _main
-                  0x003b5e                  _InitUART
-                  0x003b90                  _SendMessageDirect
+                  0x0020da                  _Consigne
+                  0x002356                  _SetRobotState
+                  0x0023be                  _SetRobotAutoControlState
+                  0x0023d8                  _SetupPidAsservissement
+                  0x002428                  _PWMSetSpeedConsignePolaire
+                  0x002446                  _PWMSetSpeedCommandPolaire
+                  0x0024f8                  _Correcteur
+                  0x0026ea                  _UpdateAsservissement
+                  0x002756                  _UpdateAsservissementGhost
+                  0x002840                  _UpdateAngleUnwrap
+                  0x0028ac                  _TransmitAsserv
+                  0x0029c4                  _InitQEI1
+                  0x0029d8                  _InitQEI2
+                  0x0029e8                  _QEIUpdateData
+                  0x002ca4                  _SendPositionData
+                  0x002cfe                  _InitTimer1
+                  0x002d16                  _InitTimer4
+                  0x002d2e                  _InitTimer23
+                  0x002d62                  _SetFreqTimer1
+                  0x002ecc                  _SetFreqTimer4
+                  0x003036                  _ModuloByAngle
+                  0x003094                  _Modulo2PIAngleRadian
+                  0x0030f8                  _getFloat
+                  0x003120                  _getDouble
+                  0x003140                  _getBytesFromFloat
+                  0x00317a                  _getBytesFromInt32
+                  0x0031b6                  _getBytesFromDouble
+                  0x0031f0                  _distancePointDroite
+                  0x003304                  _InitPWM
+                  0x00333c                  _PWMSetSpeedConsigne
+                  0x003382                  _PWMUpdateSpeed
+                  0x00357e                  _Abs
+                  0x0035a8                  _Max
+                  0x0035d6                  _Min
+                  0x003604                  _LimitToInterval
+                  0x00364c                  _RadianToDegree
+                  0x003682                  _DegreeToRadian
+                  0x0036b8                  _getFloatFromBytes
+                  0x0036fa                  _SendMessage
+                  0x003738                  _CB_TX1_Add
+                  0x00375a                  _CB_TX1_Get
+                  0x00377a                  _SendOne
+                  0x00378e                  _CB_TX1_IsTranmitting
+                  0x003796                  _CB_TX1_GetDataSize
+                  0x0037bc                  _CB_TX1_GetRemainingSize
+                  0x003894                  _InitIO
+                  0x00390e                  _LockIO
+                  0x003922                  _UnlockIO
+                  0x003936                  _InitADC1
+                  0x0039b0                  _ADC1StartConversionSequence
+                  0x0039ba                  _ADCGetResult
+                  0x0039c2                  _ADCIsConversionFinished
+                  0x0039ca                  _ADCClearConversionFinishedFlag
+                  0x0039d4                  _InitOscillator
+                  0x003a70                  _CB_RX1_Add
+                  0x003a98                  _CB_RX1_Get
+                  0x003ab8                  _CB_RX1_IsDataAvailable
+                  0x003acc                  _CB_RX1_GetDataSize
+                  0x003af2                  _CB_RX1_GetRemainingSize
+                  0x003b04                  _main
+                  0x003b88                  _InitUART
+                  0x003bba                  _SendMessageDirect
                   0xf80004                  __FGS.sec
 
 External Symbols in Program Memory (by name):
 
-                  0x003986                  _ADC1StartConversionSequence
-                  0x0039a0                  _ADCClearConversionFinishedFlag
-                  0x003990                  _ADCGetResult
-                  0x003998                  _ADCIsConversionFinished
-                  0x003554                  _Abs
-                  0x003a46                  _CB_RX1_Add
-                  0x003a6e                  _CB_RX1_Get
-                  0x003aa2                  _CB_RX1_GetDataSize
-                  0x003ac8                  _CB_RX1_GetRemainingSize
-                  0x003a8e                  _CB_RX1_IsDataAvailable
-                  0x00370e                  _CB_TX1_Add
-                  0x003730                  _CB_TX1_Get
-                  0x00376c                  _CB_TX1_GetDataSize
-                  0x003792                  _CB_TX1_GetRemainingSize
-                  0x003764                  _CB_TX1_IsTranmitting
-                  0x0020b0                  _Consigne
-                  0x0024ce                  _Correcteur
-                  0x003658                  _DegreeToRadian
+                  0x0039b0                  _ADC1StartConversionSequence
+                  0x0039ca                  _ADCClearConversionFinishedFlag
+                  0x0039ba                  _ADCGetResult
+                  0x0039c2                  _ADCIsConversionFinished
+                  0x00357e                  _Abs
+                  0x003a70                  _CB_RX1_Add
+                  0x003a98                  _CB_RX1_Get
+                  0x003acc                  _CB_RX1_GetDataSize
+                  0x003af2                  _CB_RX1_GetRemainingSize
+                  0x003ab8                  _CB_RX1_IsDataAvailable
+                  0x003738                  _CB_TX1_Add
+                  0x00375a                  _CB_TX1_Get
+                  0x003796                  _CB_TX1_GetDataSize
+                  0x0037bc                  _CB_TX1_GetRemainingSize
+                  0x00378e                  _CB_TX1_IsTranmitting
+                  0x0020da                  _Consigne
+                  0x0024f8                  _Correcteur
+                  0x003682                  _DegreeToRadian
                   0x001a7e                  _EtatGhost
-                  0x00390c                  _InitADC1
-                  0x00386a                  _InitIO
-                  0x0039aa                  _InitOscillator
-                  0x0032da                  _InitPWM
-                  0x00299a                  _InitQEI1
-                  0x0029ae                  _InitQEI2
-                  0x002cd4                  _InitTimer1
-                  0x002d04                  _InitTimer23
-                  0x002cec                  _InitTimer4
-                  0x003b5e                  _InitUART
-                  0x0035da                  _LimitToInterval
-                  0x0038e4                  _LockIO
+                  0x003936                  _InitADC1
+                  0x003894                  _InitIO
+                  0x0039d4                  _InitOscillator
+                  0x003304                  _InitPWM
+                  0x0029c4                  _InitQEI1
+                  0x0029d8                  _InitQEI2
+                  0x002cfe                  _InitTimer1
+                  0x002d2e                  _InitTimer23
+                  0x002d16                  _InitTimer4
+                  0x003b88                  _InitUART
+                  0x003604                  _LimitToInterval
+                  0x00390e                  _LockIO
                   0x001702                  _Longueur
-                  0x00357e                  _Max
-                  0x0035ac                  _Min
-                  0x00306a                  _Modulo2PIAngleRadian
-                  0x00300c                  _ModuloByAngle
-                  0x00241c                  _PWMSetSpeedCommandPolaire
-                  0x003312                  _PWMSetSpeedConsigne
-                  0x0023fe                  _PWMSetSpeedConsignePolaire
-                  0x003358                  _PWMUpdateSpeed
-                  0x0029be                  _QEIUpdateData
-                  0x003622                  _RadianToDegree
+                  0x0035a8                  _Max
+                  0x0035d6                  _Min
+                  0x003094                  _Modulo2PIAngleRadian
+                  0x003036                  _ModuloByAngle
+                  0x002446                  _PWMSetSpeedCommandPolaire
+                  0x00333c                  _PWMSetSpeedConsigne
+                  0x002428                  _PWMSetSpeedConsignePolaire
+                  0x003382                  _PWMUpdateSpeed
+                  0x0029e8                  _QEIUpdateData
+                  0x00364c                  _RadianToDegree
                   0x00147e                  _RotationGhost
-                  0x0036d0                  _SendMessage
-                  0x003b90                  _SendMessageDirect
-                  0x003750                  _SendOne
-                  0x002c7a                  _SendPositionData
+                  0x0036fa                  _SendMessage
+                  0x003bba                  _SendMessageDirect
+                  0x00377a                  _SendOne
+                  0x002ca4                  _SendPositionData
                   0x001b2c                  _Send_Ghost
                   0x001baa                  _Send_GhostLong
-                  0x002d38                  _SetFreqTimer1
-                  0x002ea2                  _SetFreqTimer4
-                  0x002394                  _SetRobotAutoControlState
-                  0x00232c                  _SetRobotState
-                  0x0023ae                  _SetupPidAsservissement
-                  0x002882                  _TransmitAsserv
+                  0x002d62                  _SetFreqTimer1
+                  0x002ecc                  _SetFreqTimer4
+                  0x0023be                  _SetRobotAutoControlState
+                  0x002356                  _SetRobotState
+                  0x0023d8                  _SetupPidAsservissement
+                  0x0028ac                  _TransmitAsserv
                   0x001d1e                  _UartCalculateChecksum
                   0x001e2c                  _UartDecodeMessage
                   0x001d8a                  _UartEncodeAndSendMessage
                   0x001ee2                  _UartProcessDecodedMessage
-                  0x0038f8                  _UnlockIO
-                  0x002816                  _UpdateAngleUnwrap
-                  0x0026c0                  _UpdateAsservissement
-                  0x00272c                  _UpdateAsservissementGhost
+                  0x003922                  _UnlockIO
+                  0x002840                  _UpdateAngleUnwrap
+                  0x0026ea                  _UpdateAsservissement
+                  0x002756                  _UpdateAsservissementGhost
                   0x001aa4                  _Waypoint
                   0x00037c                  __AD1Interrupt
                   0x000416                  __DefaultInterrupt
@@ -597,17 +597,17 @@ External Symbols in Program Memory (by name):
                   0x000cba                  _atanf
                   0x001bfa                  _carre
                   0x000e5a                  _cosf
-                  0x0031c6                  _distancePointDroite
+                  0x0031f0                  _distancePointDroite
                   0x00140e                  _fabs
                   0x000f2a                  _fabsf
                   0x000f32                  _fmodf
-                  0x00318c                  _getBytesFromDouble
-                  0x003116                  _getBytesFromFloat
-                  0x003150                  _getBytesFromInt32
-                  0x0030f6                  _getDouble
-                  0x0030ce                  _getFloat
-                  0x00368e                  _getFloatFromBytes
-                  0x003ada                  _main
+                  0x0031b6                  _getBytesFromDouble
+                  0x003140                  _getBytesFromFloat
+                  0x00317a                  _getBytesFromInt32
+                  0x003120                  _getDouble
+                  0x0030f8                  _getFloat
+                  0x0036b8                  _getFloatFromBytes
+                  0x003b04                  _main
                   0x00106a                  _sinf
                   0x001168                  _sqrtf
 
@@ -999,7 +999,7 @@ __FUID0
  .debug_abbrev      0x15ef         0x14 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
  .debug_abbrev      0x1603         0x14 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(fixsfdi.EP_o)
 
-.debug_line         0x0000       0x2786
+.debug_line         0x0000       0x278f
  *(.debug_line)
  .debug_line        0x0000        0x158 build/default/production/ChipConfig.o
  .debug_line        0x0158        0x15f build/default/production/IO.o
@@ -1012,32 +1012,32 @@ __FUID0
  .debug_line        0x0b3e        0x15d build/default/production/UART.o
  .debug_line        0x0c9b        0x1dc build/default/production/CB_TX1.o
  .debug_line        0x0e77        0x1b7 build/default/production/CB_RX1.o
- .debug_line        0x102e        0x3fe build/default/production/UART_Protocol.o
- .debug_line        0x142c        0x25b build/default/production/QEI.o
- .debug_line        0x1687        0x13d build/default/production/Utilities.o
- .debug_line        0x17c4        0x20e build/default/production/asservissement.o
- .debug_line        0x19d2        0x3f1 build/default/production/Ghost.o
- .debug_line        0x1dc3         0x3a c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
- .debug_line        0x1dfd         0x38 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
- .debug_line        0x1e35         0x59 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
- .debug_line        0x1e8e         0x56 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
- .debug_line        0x1ee4         0x3d c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(floatsisf.EP_o)
- .debug_line        0x1f21         0x4d c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
- .debug_line        0x1f6e        0x145 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
- .debug_line        0x20b3        0x130 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
- .debug_line        0x21e3         0xcf c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
- .debug_line        0x22b2         0x75 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
- .debug_line        0x2327         0x7d c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
- .debug_line        0x23a4         0x61 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
- .debug_line        0x2405         0x54 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
- .debug_line        0x2459         0x9b c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
- .debug_line        0x24f4         0x7c c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
- .debug_line        0x2570         0x56 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
- .debug_line        0x25c6         0x4a c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(floatdisf.EP_o)
- .debug_line        0x2610         0x73 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
- .debug_line        0x2683         0x5d c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
- .debug_line        0x26e0         0x45 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
- .debug_line        0x2725         0x61 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(fixsfdi.EP_o)
+ .debug_line        0x102e        0x407 build/default/production/UART_Protocol.o
+ .debug_line        0x1435        0x25b build/default/production/QEI.o
+ .debug_line        0x1690        0x13d build/default/production/Utilities.o
+ .debug_line        0x17cd        0x20e build/default/production/asservissement.o
+ .debug_line        0x19db        0x3f1 build/default/production/Ghost.o
+ .debug_line        0x1dcc         0x3a c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
+ .debug_line        0x1e06         0x38 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
+ .debug_line        0x1e3e         0x59 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
+ .debug_line        0x1e97         0x56 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
+ .debug_line        0x1eed         0x3d c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(floatsisf.EP_o)
+ .debug_line        0x1f2a         0x4d c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
+ .debug_line        0x1f77        0x145 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
+ .debug_line        0x20bc        0x130 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
+ .debug_line        0x21ec         0xcf c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
+ .debug_line        0x22bb         0x75 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
+ .debug_line        0x2330         0x7d c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
+ .debug_line        0x23ad         0x61 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
+ .debug_line        0x240e         0x54 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
+ .debug_line        0x2462         0x9b c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
+ .debug_line        0x24fd         0x7c c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
+ .debug_line        0x2579         0x56 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
+ .debug_line        0x25cf         0x4a c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(floatdisf.EP_o)
+ .debug_line        0x2619         0x73 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
+ .debug_line        0x268c         0x5d c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
+ .debug_line        0x26e9         0x45 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
+ .debug_line        0x272e         0x61 c:/program files/microchip/xc-dsc/v3.30/bin/bin/../../lib\libc99-pic30-elf.a(fixsfdi.EP_o)
 
 .debug_frame        0x0000        0x9b6
  *(.debug_frame)
@@ -4283,7 +4283,7 @@ __c30_signature
  .ivt._U1RXInterrupt
                   0x00002a          0x2 build/default/production/CB_RX1.o
 
-.text             0x00147e       0x2322
+.text             0x00147e       0x234c
  .text            0x00147e        0x8a0 build/default/production/Ghost.o
                   0x00147e                  _RotationGhost
                   0x001702                  _Longueur
@@ -4292,88 +4292,88 @@ __c30_signature
                   0x001b2c                  _Send_Ghost
                   0x001baa                  _Send_GhostLong
                   0x001bfa                  _carre
- .text            0x001d1e        0x690 build/default/production/UART_Protocol.o
+ .text            0x001d1e        0x6ba build/default/production/UART_Protocol.o
                   0x001d1e                  _UartCalculateChecksum
                   0x001d8a                  _UartEncodeAndSendMessage
                   0x001e2c                  _UartDecodeMessage
                   0x001ee2                  _UartProcessDecodedMessage
-                  0x0020b0                  _Consigne
-                  0x00232c                  _SetRobotState
-                  0x002394                  _SetRobotAutoControlState
- .text            0x0023ae        0x5ec build/default/production/asservissement.o
-                  0x0023ae                  _SetupPidAsservissement
-                  0x0023fe                  _PWMSetSpeedConsignePolaire
-                  0x00241c                  _PWMSetSpeedCommandPolaire
-                  0x0024ce                  _Correcteur
-                  0x0026c0                  _UpdateAsservissement
-                  0x00272c                  _UpdateAsservissementGhost
-                  0x002816                  _UpdateAngleUnwrap
-                  0x002882                  _TransmitAsserv
- .text            0x00299a        0x33a build/default/production/QEI.o
-                  0x00299a                  _InitQEI1
-                  0x0029ae                  _InitQEI2
-                  0x0029be                  _QEIUpdateData
-                  0x002c7a                  _SendPositionData
- .text            0x002cd4        0x338 build/default/production/timer.o
-                  0x002cd4                  _InitTimer1
-                  0x002cec                  _InitTimer4
-                  0x002d04                  _InitTimer23
-                  0x002d38                  _SetFreqTimer1
-                  0x002ea2                  _SetFreqTimer4
- .text            0x00300c        0x2ce build/default/production/Utilities.o
-                  0x00300c                  _ModuloByAngle
-                  0x00306a                  _Modulo2PIAngleRadian
-                  0x0030ce                  _getFloat
-                  0x0030f6                  _getDouble
-                  0x003116                  _getBytesFromFloat
-                  0x003150                  _getBytesFromInt32
-                  0x00318c                  _getBytesFromDouble
-                  0x0031c6                  _distancePointDroite
- .text            0x0032da        0x27a build/default/production/PWM.o
-                  0x0032da                  _InitPWM
-                  0x003312                  _PWMSetSpeedConsigne
-                  0x003358                  _PWMUpdateSpeed
- .text            0x003554        0x17c build/default/production/ToolBox.o
-                  0x003554                  _Abs
-                  0x00357e                  _Max
-                  0x0035ac                  _Min
-                  0x0035da                  _LimitToInterval
-                  0x003622                  _RadianToDegree
-                  0x003658                  _DegreeToRadian
-                  0x00368e                  _getFloatFromBytes
- .text            0x0036d0         0xd0 build/default/production/CB_TX1.o
-                  0x0036d0                  _SendMessage
-                  0x00370e                  _CB_TX1_Add
-                  0x003730                  _CB_TX1_Get
-                  0x003750                  _SendOne
-                  0x003764                  _CB_TX1_IsTranmitting
-                  0x00376c                  _CB_TX1_GetDataSize
-                  0x003792                  _CB_TX1_GetRemainingSize
+                  0x0020da                  _Consigne
+                  0x002356                  _SetRobotState
+                  0x0023be                  _SetRobotAutoControlState
+ .text            0x0023d8        0x5ec build/default/production/asservissement.o
+                  0x0023d8                  _SetupPidAsservissement
+                  0x002428                  _PWMSetSpeedConsignePolaire
+                  0x002446                  _PWMSetSpeedCommandPolaire
+                  0x0024f8                  _Correcteur
+                  0x0026ea                  _UpdateAsservissement
+                  0x002756                  _UpdateAsservissementGhost
+                  0x002840                  _UpdateAngleUnwrap
+                  0x0028ac                  _TransmitAsserv
+ .text            0x0029c4        0x33a build/default/production/QEI.o
+                  0x0029c4                  _InitQEI1
+                  0x0029d8                  _InitQEI2
+                  0x0029e8                  _QEIUpdateData
+                  0x002ca4                  _SendPositionData
+ .text            0x002cfe        0x338 build/default/production/timer.o
+                  0x002cfe                  _InitTimer1
+                  0x002d16                  _InitTimer4
+                  0x002d2e                  _InitTimer23
+                  0x002d62                  _SetFreqTimer1
+                  0x002ecc                  _SetFreqTimer4
+ .text            0x003036        0x2ce build/default/production/Utilities.o
+                  0x003036                  _ModuloByAngle
+                  0x003094                  _Modulo2PIAngleRadian
+                  0x0030f8                  _getFloat
+                  0x003120                  _getDouble
+                  0x003140                  _getBytesFromFloat
+                  0x00317a                  _getBytesFromInt32
+                  0x0031b6                  _getBytesFromDouble
+                  0x0031f0                  _distancePointDroite
+ .text            0x003304        0x27a build/default/production/PWM.o
+                  0x003304                  _InitPWM
+                  0x00333c                  _PWMSetSpeedConsigne
+                  0x003382                  _PWMUpdateSpeed
+ .text            0x00357e        0x17c build/default/production/ToolBox.o
+                  0x00357e                  _Abs
+                  0x0035a8                  _Max
+                  0x0035d6                  _Min
+                  0x003604                  _LimitToInterval
+                  0x00364c                  _RadianToDegree
+                  0x003682                  _DegreeToRadian
+                  0x0036b8                  _getFloatFromBytes
+ .text            0x0036fa         0xd0 build/default/production/CB_TX1.o
+                  0x0036fa                  _SendMessage
+                  0x003738                  _CB_TX1_Add
+                  0x00375a                  _CB_TX1_Get
+                  0x00377a                  _SendOne
+                  0x00378e                  _CB_TX1_IsTranmitting
+                  0x003796                  _CB_TX1_GetDataSize
+                  0x0037bc                  _CB_TX1_GetRemainingSize
 
-.dinit            0x0037a0         0xca
- .dinit           0x0037a0         0xca data_init
+.dinit            0x0037ca         0xca
+ .dinit           0x0037ca         0xca data_init
 
-.text             0x00386a        0x366
- .text            0x00386a         0xa2 build/default/production/IO.o
-                  0x00386a                  _InitIO
-                  0x0038e4                  _LockIO
-                  0x0038f8                  _UnlockIO
- .text            0x00390c         0x9e build/default/production/ADC.o
-                  0x00390c                  _InitADC1
-                  0x003986                  _ADC1StartConversionSequence
-                  0x003990                  _ADCGetResult
-                  0x003998                  _ADCIsConversionFinished
-                  0x0039a0                  _ADCClearConversionFinishedFlag
- .text            0x0039aa         0x9c build/default/production/ChipConfig.o
-                  0x0039aa                  _InitOscillator
- .text            0x003a46         0x94 build/default/production/CB_RX1.o
-                  0x003a46                  _CB_RX1_Add
-                  0x003a6e                  _CB_RX1_Get
-                  0x003a8e                  _CB_RX1_IsDataAvailable
-                  0x003aa2                  _CB_RX1_GetDataSize
-                  0x003ac8                  _CB_RX1_GetRemainingSize
- .text            0x003ada         0x84 build/default/production/main.o
-                  0x003ada                  _main
- .text            0x003b5e         0x72 build/default/production/UART.o
-                  0x003b5e                  _InitUART
-                  0x003b90                  _SendMessageDirect
+.text             0x003894        0x366
+ .text            0x003894         0xa2 build/default/production/IO.o
+                  0x003894                  _InitIO
+                  0x00390e                  _LockIO
+                  0x003922                  _UnlockIO
+ .text            0x003936         0x9e build/default/production/ADC.o
+                  0x003936                  _InitADC1
+                  0x0039b0                  _ADC1StartConversionSequence
+                  0x0039ba                  _ADCGetResult
+                  0x0039c2                  _ADCIsConversionFinished
+                  0x0039ca                  _ADCClearConversionFinishedFlag
+ .text            0x0039d4         0x9c build/default/production/ChipConfig.o
+                  0x0039d4                  _InitOscillator
+ .text            0x003a70         0x94 build/default/production/CB_RX1.o
+                  0x003a70                  _CB_RX1_Add
+                  0x003a98                  _CB_RX1_Get
+                  0x003ab8                  _CB_RX1_IsDataAvailable
+                  0x003acc                  _CB_RX1_GetDataSize
+                  0x003af2                  _CB_RX1_GetRemainingSize
+ .text            0x003b04         0x84 build/default/production/main.o
+                  0x003b04                  _main
+ .text            0x003b88         0x72 build/default/production/UART.o
+                  0x003b88                  _InitUART
+                  0x003bba                  _SendMessageDirect
