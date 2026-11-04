@@ -1,0 +1,8 @@
+﻿path: C:/Github/IUT_Phamngoc_Michel/Camera/YOLO (etiquetage)
+train: images/train
+val: images/val
+test: images/test
+nc: 2
+names:
+  0: QRJaune
+  1: QRBleu
