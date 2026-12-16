@@ -27,6 +27,7 @@ void Consigne ( float x, float y, float ecart);
 #define PayloadLengthLSB  4
 #define Payload 5
 #define CheckSum 6
+#define ArUcoVus 10
 #define SET_ROBOT_STATE 0x0051
 #define SET_ROBOT_MANUAL_CONTROL 0x0052
 #define COMMAND_PID_MOTEUR 0x0067

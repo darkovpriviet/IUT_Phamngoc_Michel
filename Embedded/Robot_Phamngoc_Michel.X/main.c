@@ -48,6 +48,7 @@ int main(void) {
     //InitTimer23();
     InitQEI1();
     InitQEI2();
+    InitUART_Cam();
 
 
 

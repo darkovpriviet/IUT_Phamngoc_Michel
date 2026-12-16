@@ -63,6 +63,9 @@ void InitIO()
     UnlockIO(); // On unlock les registres d'entrées/sorties, ainsi que les registres des PPS
     _U1RXR = 78; //Remappe la RP... sur l?éentre Rx1
     _RP79R = 0b00001; //Remappe la sortie Tx1 vers RP... 
+    _U2RXR = 18;
+
+    
    //Assignation des remappable pins
         
     LockIO(); // On lock les registres d'entrées/sorties, ainsi que les registres des PPS

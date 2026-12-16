@@ -45,3 +45,7 @@ float getFloatFromBytes(const unsigned char *p, int index)
 
     return f;
 }
+
+unsigned int getU16(unsigned char *p, int i ){
+    return(p[i]<<8) |p [i+1];
+}

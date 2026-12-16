@@ -23,6 +23,10 @@ int etapeghost;
 float a;
 float b;
 float c;
+int x,i,id;
+int y;
+char nb;
+int k;
 float save_1;
 
 
@@ -113,6 +117,7 @@ void UartDecodeMessage(unsigned char c) {
             }
             rcvState = Waiting;
             break;
+         
         default:
             rcvState = Waiting;
             break;
@@ -209,17 +214,28 @@ void UartProcessDecodedMessage(int function,
         case COMMAND_PD_ANG:
            SetupPidAsservissement(&robotState.PDLin,getFloatFromBytes(payload,0),0,getFloatFromBytes(payload,4),100,400,200);
             break;
+            
+            
+            
+          case ArUcoVus:
+              nb =payload[0];
+          
+              for (k=0; k<nb;k++){
+                   i =1+ 10*k;
+                   id = getU16(payload,i);
+                   x =getU16(payload,i+2);
+                   y =getU16(payload,i+4);
+              }
+        
+        
+        
+        break;
         default:
             break;
-
-
-
-
-
-
-
-
     }
+   
+        
+        
 
 
 

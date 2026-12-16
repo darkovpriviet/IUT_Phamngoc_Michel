@@ -15,6 +15,7 @@ float LimitToInterval(float value, float lowLimit, float highLimit);
 float RadianToDegree(float value);
 float DegreeToRadian(float value);
 float getFloatFromBytes(const unsigned char *p, int index);
+unsigned int getU16(unsigned char *p, int i );
 
 
 #endif	/* TOOLBOX_H */
